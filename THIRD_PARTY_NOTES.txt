@@ -1,0 +1,3 @@
+Ruffle is a third-party Flash Player emulator. This project downloads the Ruffle web runtime from the npm package @ruffle-rs/ruffle during the build workflow. Review Ruffle's license and notices at its official project repository before redistribution.
+
+The GDBR SWF is user-provided game content and remains unmodified in this project.
